@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore brand-name shoes, build a wishlist, and create resale listings with Soley Moley Swap, a front-end course project."
+    />
+    <title>Shop all shoes | Soley Moley Swap</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="browse">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">
+      GOOD SHOES DESERVE ANOTHER CHAPTER <span>Browse. Save. Relist.</span>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Soley Moley Swap home"
+          ><span class="brand-icon" aria-hidden="true">sm.</span
+          ><span>SOLEY MOLEY<span class="wordmark-small">SWAP</span></span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Menu
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a
+          ><a href="browse.html" aria-current="page">Shop all shoes</a
+          ><a href="favorites.html"
+            >Saved <span class="favorite-count">0</span></a
+          ><a class="nav-sell" href="sell.html">List your pair</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="section-wrap catalog-main">
+      <div class="page-intro">
+        <p class="eyebrow">YOUR NEXT FIND</p>
+        <h1>Every style. Your kind of sole.</h1>
+        <p>
+          Brand-name shoes for the court, the trail, and everything in between.
+        </p>
+      </div>
+      <form
+        id="filters"
+        class="catalog-layout"
+        role="search"
+        aria-label="Filter shoes"
+      >
+        <aside class="filters">
+          <div class="filter-title">
+            <h2>Find your fit</h2>
+            <button type="reset" class="reset-button">Reset all</button>
+          </div>
+          <label for="search">Search shoes</label
+          ><input
+            id="search"
+            name="search"
+            type="search"
+            placeholder="Name, brand, or style"
+          /><label for="brand">Brand</label
+          ><select id="brand" name="brand">
+            <option value="">All brands</option></select
+          ><label for="type">Shoe type</label
+          ><select id="type" name="type">
+            <option value="">All shoe types</option></select
+          ><label for="audience">Sizing group</label
+          ><select id="audience" name="audience">
+            <option value="">All sizing groups</option>
+            <option>Men</option>
+            <option>Women</option>
+            <option>Unisex</option>
+            <option>Kids</option></select
+          ><label for="size">Size (US)</label
+          ><select id="size" name="size">
+            <option value="">All sizes</option></select
+          ><label for="max-price"
+            >Maximum price
+            <output id="price-output" for="max-price">$500</output></label
+          ><input
+            id="max-price"
+            name="max-price"
+            type="range"
+            min="0"
+            max="500"
+            step="5"
+            value="500"
+          /><label for="condition">Condition</label
+          ><select id="condition" name="condition">
+            <option value="">Any condition</option>
+            <option>New</option>
+            <option>Like new</option>
+            <option>Good</option>
+          </select>
+          <p class="filter-note">
+            US sizes are listed as supplied. Check the sizing group in each
+            listing.
+          </p>
+        </aside>
+        <section class="catalog-results" aria-label="Matching shoes">
+          <div class="results-bar">
+            <p id="results-count" role="status" aria-live="polite"></p>
+            <div>
+              <label for="sort">Sort by</label
+              ><select id="sort" name="sort">
+                <option value="featured">Featured</option>
+                <option value="low">Price: low to high</option>
+                <option value="high">Price: high to low</option>
+                <option value="new">Newest first</option>
+              </select>
+            </div>
+          </div>
+          <div id="catalog-grid" class="product-grid"></div>
+          <div id="empty-state" class="empty-state" hidden>
+            <h2>No pairs match just yet.</h2>
+            <p>
+              Try a different size, widen your budget, or reset your filters.
+            </p>
+            <button class="button primary" type="reset">Reset filters</button>
+          </div>
+        </section>
+      </form>
+    </main>
+    <footer class="site-footer">
+      <div>
+        <a class="footer-brand" href="index.html">SOLEY MOLEY SWAP</a>
+        <p>A fresh start for your next favorite pair.</p>
+      </div>
+      <div>
+        <p>Created by William Alexander Concepcion</p>
+        <p class="disclosure">
+          Front-end course prototype. Sample listings and prices. No purchases,
+          authentication service, or real transactions. Your saved items and
+          listings stay in this browser.
+        </p>
+        <a href="assets/credits.txt">Image credits</a>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="product-dialog" aria-labelledby="detail-title">
+      <button
+        class="dialog-close"
+        type="button"
+        aria-label="Close shoe details"
+      >
+        Close ×
+      </button>
+      <div id="detail-content"></div>
+    </dialog>
+    <noscript
+      ><p class="notice">
+        Please enable JavaScript to use the catalog, favorites, and listing
+        form.
+      </p></noscript
+    >
+  </body>
+</html>

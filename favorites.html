@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore brand-name shoes, build a wishlist, and create resale listings with Soley Moley Swap, a front-end course project."
+    />
+    <title>Saved shoes | Soley Moley Swap</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="favorites">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">
+      GOOD SHOES DESERVE ANOTHER CHAPTER <span>Browse. Save. Relist.</span>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Soley Moley Swap home"
+          ><span class="brand-icon" aria-hidden="true">sm.</span
+          ><span>SOLEY MOLEY<span class="wordmark-small">SWAP</span></span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Menu
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="browse.html">Shop all shoes</a
+          ><a href="favorites.html" aria-current="page"
+            >Saved <span class="favorite-count">0</span></a
+          ><a class="nav-sell" href="sell.html">List your pair</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="section-wrap saved-main">
+      <div class="page-intro">
+        <p class="eyebrow">YOUR SHORTLIST</p>
+        <h1>Good taste. Saved.</h1>
+        <p>All the pairs you have your eye on, together in one place.</p>
+      </div>
+      <p id="saved-count" class="muted" role="status"></p>
+      <div id="favorites-grid" class="product-grid"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <span class="empty-icon" aria-hidden="true">♡</span>
+        <h2>Your next favorite is waiting.</h2>
+        <p>Tap “Save” on a shoe to keep it here for later.</p>
+        <a class="button primary" href="browse.html">Explore the collection</a>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div>
+        <a class="footer-brand" href="index.html">SOLEY MOLEY SWAP</a>
+        <p>A fresh start for your next favorite pair.</p>
+      </div>
+      <div>
+        <p>Created by William Alexander Concepcion</p>
+        <p class="disclosure">
+          Front-end course prototype. Sample listings and prices. No purchases,
+          authentication service, or real transactions. Your saved items and
+          listings stay in this browser.
+        </p>
+        <a href="assets/credits.txt">Image credits</a>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="product-dialog" aria-labelledby="detail-title">
+      <button
+        class="dialog-close"
+        type="button"
+        aria-label="Close shoe details"
+      >
+        Close ×
+      </button>
+      <div id="detail-content"></div>
+    </dialog>
+    <noscript
+      ><p class="notice">
+        Please enable JavaScript to use the catalog, favorites, and listing
+        form.
+      </p></noscript
+    >
+  </body>
+</html>

@@ -1,0 +1,23 @@
+SOLEY MOLEY SWAP — IMAGE CREDITS
+
+Downloaded photo assets from Unsplash (https://unsplash.com/license).
+The following photo IDs identify the source images. Photo subjects are illustrative,
+not seller-supplied evidence of the sample inventory's condition or authenticity.
+Product names, prices, sizes, availability, and condition are demonstration data.
+Brand names identify sample listings and do not imply affiliation or endorsement.
+
+red-runner.jpg    https://images.unsplash.com/photo-1542291026-7eec264c27ff
+white-trainer.jpg https://images.unsplash.com/photo-1600185365483-26d7a4cc7519
+tan-trainer.jpg   https://images.unsplash.com/photo-1549298916-b41d501d3772
+vans.jpg          https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77
+boots.jpg         https://images.unsplash.com/photo-1638247025967-b4e38f787b76
+converse.jpg      https://images.unsplash.com/photo-1607522370275-f14206abe5d3
+adidas.jpg        https://images.unsplash.com/photo-1518002171953-a080ee817e1f
+sandals.jpg       https://images.unsplash.com/photo-1603487742131-4160ec999306
+dress.jpg         https://images.unsplash.com/photo-1614252235316-8c857d38b5f4
+
+All category SVGs, fallback artwork, and the sm. favicon are original code-drawn
+illustrations created for this project. They do not depict exact branded models.
+All photos are included locally; no image API key or CDN request is required to
+browse sample inventory. Photos provided in user-created listings load externally.
+Typography uses the viewer's system Arial, Helvetica, or sans-serif font.

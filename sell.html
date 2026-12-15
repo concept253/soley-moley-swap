@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore brand-name shoes, build a wishlist, and create resale listings with Soley Moley Swap, a front-end course project."
+    />
+    <title>List your pair | Soley Moley Swap</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="sell">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">
+      GOOD SHOES DESERVE ANOTHER CHAPTER <span>Browse. Save. Relist.</span>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Soley Moley Swap home"
+          ><span class="brand-icon" aria-hidden="true">sm.</span
+          ><span>SOLEY MOLEY<span class="wordmark-small">SWAP</span></span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Menu
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="browse.html">Shop all shoes</a
+          ><a href="favorites.html"
+            >Saved <span class="favorite-count">0</span></a
+          ><a class="nav-sell" href="sell.html" aria-current="page"
+            >List your pair</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="section-wrap">
+      <div class="page-intro">
+        <p class="eyebrow">MAKE ROOM FOR WHAT'S NEXT</p>
+        <h1>Give your pair a new chapter.</h1>
+        <p>Add a sample resale listing. Your listing stays in this browser.</p>
+      </div>
+      <div class="sell-layout">
+        <form id="listing-form">
+          <h2>The details make the difference.</h2>
+          <p class="muted">
+            All fields marked * are required. Prices are in US dollars.
+          </p>
+          <div id="form-errors" role="alert" tabindex="-1"></div>
+          <div class="form-grid">
+            <div class="full">
+              <label for="shoe-name">Shoe name *</label
+              ><input
+                id="shoe-name"
+                name="name"
+                required
+                maxlength="80"
+                placeholder="e.g., Nike Air Force 1"
+              />
+            </div>
+            <div>
+              <label for="shoe-brand">Brand *</label
+              ><input
+                id="shoe-brand"
+                name="brand"
+                list="brand-options"
+                required
+                maxlength="40"
+                placeholder="Select or enter a brand"
+              /><datalist id="brand-options"></datalist>
+            </div>
+            <div>
+              <label for="shoe-type">Shoe type *</label
+              ><select id="shoe-type" name="type" required>
+                <option value="">Choose a type</option>
+              </select>
+            </div>
+            <div>
+              <label for="shoe-audience">Sizing group *</label
+              ><select id="shoe-audience" name="audience" required>
+                <option value="">Choose a group</option>
+                <option>Men</option>
+                <option>Women</option>
+                <option>Unisex</option>
+                <option>Kids</option>
+              </select>
+            </div>
+            <div>
+              <label for="shoe-size">Size (US) *</label
+              ><input
+                id="shoe-size"
+                name="size"
+                type="number"
+                min="1"
+                max="18"
+                step="0.5"
+                required
+                placeholder="9.5"
+              />
+            </div>
+            <div>
+              <label for="shoe-condition">Condition *</label
+              ><select id="shoe-condition" name="condition" required>
+                <option value="">Choose condition</option>
+                <option>New</option>
+                <option>Like new</option>
+                <option>Good</option>
+              </select>
+            </div>
+            <div>
+              <label for="shoe-price">Asking price (USD) *</label
+              ><input
+                id="shoe-price"
+                name="price"
+                type="number"
+                min="1"
+                max="500"
+                step="0.01"
+                required
+                placeholder="85"
+              />
+            </div>
+            <div class="full">
+              <label for="shoe-description">Description *</label
+              ><textarea
+                id="shoe-description"
+                name="description"
+                rows="4"
+                minlength="20"
+                maxlength="1000"
+                required
+                placeholder="Describe the color, fit, wear, and any flaws."
+              ></textarea>
+            </div>
+            <div class="full">
+              <label for="shoe-image">Photo URL *</label
+              ><input
+                id="shoe-image"
+                name="image"
+                type="url"
+                required
+                placeholder="https://example.com/my-shoes.jpg"
+                aria-describedby="photo-help"
+              /><small id="photo-help"
+                >Use an HTTPS image URL. Unavailable photos show a fallback.
+                Photos load from their original host.</small
+              >
+            </div>
+          </div>
+          <button class="button primary" type="submit">
+            Add sample listing
+          </button>
+          <p id="listing-success" role="status"></p>
+        </form>
+        <aside class="preview-panel">
+          <p class="eyebrow">YOUR LISTING PREVIEW</p>
+          <div id="listing-preview"></div>
+          <div class="seller-tip">
+            <h3>A better listing starts with honesty.</h3>
+            <p>
+              Use your own photo, include the right sizing group, and mention
+              wear or missing packaging.
+            </p>
+          </div>
+          <p class="disclosure">
+            This is a front-end prototype. No listing is shared with other
+            visitors, and no payments or personal contact details are collected.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div>
+        <a class="footer-brand" href="index.html">SOLEY MOLEY SWAP</a>
+        <p>A fresh start for your next favorite pair.</p>
+      </div>
+      <div>
+        <p>Created by William Alexander Concepcion</p>
+        <p class="disclosure">
+          Front-end course prototype. Sample listings and prices. No purchases,
+          authentication service, or real transactions. Your saved items and
+          listings stay in this browser.
+        </p>
+        <a href="assets/credits.txt">Image credits</a>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="product-dialog" aria-labelledby="detail-title">
+      <button
+        class="dialog-close"
+        type="button"
+        aria-label="Close shoe details"
+      >
+        Close ×
+      </button>
+      <div id="detail-content"></div>
+    </dialog>
+    <noscript
+      ><p class="notice">
+        Please enable JavaScript to use the catalog, favorites, and listing
+        form.
+      </p></noscript
+    >
+  </body>
+</html>

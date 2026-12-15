@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore brand-name shoes, build a wishlist, and create resale listings with Soley Moley Swap, a front-end course project."
+    />
+    <title>Home | Soley Moley Swap</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">
+      GOOD SHOES DESERVE ANOTHER CHAPTER <span>Browse. Save. Relist.</span>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Soley Moley Swap home"
+          ><span class="brand-icon" aria-hidden="true">sm.</span
+          ><span>SOLEY MOLEY<span class="wordmark-small">SWAP</span></span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Menu
+        </button>
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a
+          ><a href="browse.html">Shop all shoes</a
+          ><a href="favorites.html"
+            >Saved <span class="favorite-count">0</span></a
+          ><a class="nav-sell" href="sell.html">List your pair</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">THE NEXT PAIR IS OUT THERE</p>
+          <h1>Big brands.<br />Fresh finds.<br /><em>Second chances.</em></h1>
+          <p class="hero-description">
+            From court classics to everyday boots. Find a pair that fits your
+            style, or give yours a new home.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="browse.html">Find your next pair</a
+            ><a class="text-link" href="sell.html"
+              >Make room in your rotation</a
+            >
+          </div>
+          <p class="hero-note">Sneakers, runners, boots, sandals & more</p>
+        </div>
+        <div class="hero-art">
+          <img
+            src="assets/images/white-trainer.jpg"
+            alt="White Nike sneaker with orange detailing"
+            width="1000"
+            height="800"
+            fetchpriority="high"
+          /><span class="hero-stamp">A NEW<br />SOLE STORY.</span>
+          <div class="art-caption">
+            <span>THE EVERYDAY ROTATION</span
+            ><span>Good style keeps moving.</span>
+          </div>
+        </div>
+      </section>
+      <section class="brand-strip" aria-label="Featured brands">
+        <span>Nike</span><span>adidas</span><span>New Balance</span
+        ><span>Vans</span><span>Timberland</span><span>Birkenstock</span>
+      </section>
+      <section class="section-wrap">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">FIND YOUR FIT</p>
+            <h2>More than sneakers.</h2>
+          </div>
+          <a class="text-link" href="browse.html">Explore every style</a>
+        </div>
+        <div class="category-grid">
+          <a class="category cat-sneaker" href="browse.html?type=Sneakers"
+            ><span>Sneakers</span><small>Everyday icons</small></a
+          ><a class="category cat-running" href="browse.html?type=Running"
+            ><span>Running</span><small>Pick up the pace</small></a
+          ><a class="category cat-boot" href="browse.html?type=Boots"
+            ><span>Boots</span><small>Built for your day</small></a
+          ><a class="category cat-sandal" href="browse.html?type=Sandals"
+            ><span>Sandals</span><small>Take it easy</small></a
+          >
+        </div>
+      </section>
+      <section class="section-wrap featured">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">THE ROTATION EDIT</p>
+            <h2>Pairs worth a second look.</h2>
+          </div>
+          <a class="text-link" href="browse.html">Shop all shoes</a>
+        </div>
+        <div class="product-grid" id="featured-grid"></div>
+      </section>
+      <section class="how-section section-wrap">
+        <div>
+          <p class="eyebrow">KEEP GOOD SHOES MOVING</p>
+          <h2>Your style.<br />Your next chapter.</h2>
+          <a class="button primary" href="sell.html">Create a listing</a>
+        </div>
+        <div class="how-steps">
+          <article>
+            <h3>Find your pair</h3>
+            <p>
+              Browse by brand, style, size, and budget. Check the condition
+              before you save.
+            </p>
+          </article>
+          <article>
+            <h3>Build your shortlist</h3>
+            <p>
+              Keep your favorites together and come back when you're ready to
+              compare.
+            </p>
+          </article>
+          <article>
+            <h3>Share your rotation</h3>
+            <p>
+              Try the listing form with a photo and honest details about your
+              pair.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div>
+        <a class="footer-brand" href="index.html">SOLEY MOLEY SWAP</a>
+        <p>A fresh start for your next favorite pair.</p>
+      </div>
+      <div>
+        <p>Created by William Alexander Concepcion</p>
+        <p class="disclosure">
+          Front-end course prototype. Sample listings and prices. No purchases,
+          authentication service, or real transactions. Your saved items and
+          listings stay in this browser.
+        </p>
+        <a href="assets/credits.txt">Image credits</a>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="product-dialog" aria-labelledby="detail-title">
+      <button
+        class="dialog-close"
+        type="button"
+        aria-label="Close shoe details"
+      >
+        Close ×
+      </button>
+      <div id="detail-content"></div>
+    </dialog>
+    <noscript
+      ><p class="notice">
+        Please enable JavaScript to use the catalog, favorites, and listing
+        form.
+      </p></noscript
+    >
+  </body>
+</html>
